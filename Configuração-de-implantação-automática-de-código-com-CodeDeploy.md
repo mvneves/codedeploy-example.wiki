@@ -64,6 +64,17 @@ sudo service codedeploy-agent status
 
 ## Passo 3: Configurar o serviço CodeDeploy
 
+### Criar um service role para serviço CodeDeploy
+
+1. Acessar a console do IAM: https://console.aws.amazon.com/iam/.
+2. Acessar a opção **Roles** no menu lateral e clicar em **Create role**
+3. Escolher **AWS service** e, da lista **Choose the service that will use this role** escolher **CodeDeploy**
+4. Na opção **Select your use case**, selecionar CodeDeploy
+5. Clicar em **Next** até a última etapa
+6. Por fim, atribuir o nome do role **CodeDeployServiceRole** e clicar em **Create role**
+
+### Configurar uma nova aplicação no CodeDeploy
+
 1. Acessar o serviço **CodeDeploy**
 2. Acessar a opção **Applications* no menu lateral e clicar em **Create application**
 3. Escolher um nome qualquer para a aplicação, escolher a plataforma **EC2/On-premises** e clicar botão **Create application**
