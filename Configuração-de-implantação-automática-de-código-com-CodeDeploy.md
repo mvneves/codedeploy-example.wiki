@@ -59,7 +59,13 @@ sudo service codedeploy-agent status
 
 ## Passo 2: Preparar a aplicação
 
-## Passo 3:   
+1. Obter o código fonte de https://github.com/mvneves/codedeploy-example
+2. Gerar um arquivo aplicacao.zip contendo o conteúdo do repositório e fazer upload em um repositório do S3
+
+## Passo 3: Configurar o serviço CodeDeploy
+
+
+
 ## Referências:
 
 * Create a Service Role for CodeDeploy: https://docs.aws.amazon.com/codedeploy/latest/userguide/getting-started-create-service-role.html
