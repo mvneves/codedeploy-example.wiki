@@ -64,7 +64,27 @@ sudo service codedeploy-agent status
 
 ## Passo 3: Configurar o serviço CodeDeploy
 
+1. Acessar o serviço **CodeDeploy**
+2. Acessar a opção **Applications* no menu lateral e clicar em **Create application**
+3. Escolher um nome qualquer para a aplicação, escolher a plataforma **EC2/On-premises** e clicar botão **Create application**
+4. Acessar a aplicação récem criada e clicar em **Create deployment group**
+5. Atribuir um nome para o grupo (ex: producao)
+6. Selecionar o service role criado anteriormente: **CodeDeployRole**
+7. Selecionar o tipo do deploy como in-place
+8. Escolher a configuração do ambiente como **Amazon EC2 Instances** e escolher a mesma tag atribuida para a VM
+9. Desabilitar a opção **Enable load balancing**
+10. Clicar em **Create deployment group**
 
+## Passo 4: Criar um deploy da aplicação
+
+1. Navegar novamente para a aplicação criada no serviço CodeDeploy
+2. Clicar no botão **Create deploy**
+3. Escolher o deployment group criado anteriormente (ex: producao)
+4. Escolher a opção de obter o código fonte do S3
+5. Especificar o caminho do arquivo .zip no S3 (ex: s3://nome-do-bucket/aplicacao.zip)
+6. Na seção **Additional deployment behavior settings**, marcar a opção _Don't fail the deployment ..._ e a _Overwrite the content_
+7. Clicar em **Create deployment**
+8. Verificar se a aplicação subiu com sucesso na instância alvo
 
 ## Referências:
 
