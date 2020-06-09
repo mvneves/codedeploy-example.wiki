@@ -86,7 +86,7 @@ sudo service codedeploy-agent status
 9. Desabilitar a opção **Enable load balancing**
 10. Clicar em **Create deployment group**
 
-## Passo 4: Criar um deploy da aplicação
+## Passo 4: Fazer deploy da aplicação
 
 1. Navegar novamente para a aplicação criada no serviço CodeDeploy
 2. Clicar no botão **Create deploy**
