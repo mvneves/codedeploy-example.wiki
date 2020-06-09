@@ -1,5 +1,5 @@
 
-## Passo 1: Preparar uma instância do EC2 para receber o deploy automático
+## Passo 1: Preparar uma instância do EC2 para receber o deploy
 
 ### Criar um IAM profile para permitir que a VM possa acessar o S3
 
