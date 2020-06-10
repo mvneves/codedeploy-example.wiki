@@ -4,7 +4,7 @@
 ### Criar um IAM profile para permitir que a VM possa acessar o S3
 
 1. Acessar a console do serviço IAM em https://console.aws.amazon.com/iam
-2. Criar uma ova política de acesso:
+2. Criar uma nova política de acesso:
 3. Acessar a opção **Polices** no menu e depois criar no botão **Create policy**
 4. Clicar na aba JSON e colar o seguinte conteúdo:
 
