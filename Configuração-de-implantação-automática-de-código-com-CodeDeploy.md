@@ -80,7 +80,7 @@ sudo service codedeploy-agent status
 3. Escolher um nome qualquer para a aplicação, escolher a plataforma **EC2/On-premises** e clicar botão **Create application**
 4. Acessar a aplicação récem criada e clicar em **Create deployment group**
 5. Atribuir um nome para o grupo (ex: producao)
-6. Selecionar o service role criado anteriormente: **CodeDeployRole**
+6. Selecionar o service role criado anteriormente: ** CodeDeployServiceRole**
 7. Selecionar o tipo do deploy como in-place
 8. Escolher a configuração do ambiente como **Amazon EC2 Instances** e escolher a mesma tag atribuida para a VM
 9. Desabilitar a opção **Enable load balancing**
