@@ -38,7 +38,7 @@
 2. Iniciar o wizard através do botão **Launch Instance / Executar instânica**;
 3. Escolher o sistema operacional Ubuntu Server 18.04 LTS e tipo t2.micro (Free-tier eligible);
 4. Na etapa **Step 3: Configure Instance Details**, atribuir para a VM o **IAM role** criado anteriormente (com nome CodeDeployDemo-EC2-Instance-Profile);
-5. Na etapa **Step 5: Add Tags**, atribuir uma **tag** para a VM (ex: usar chave _codeploy_ e valor _yes_)
+5. Na etapa **Step 5: Add Tags**, atribuir uma **tag** para a VM (ex: usar chave _codeploy_ e valor _producao_)
 6. Na etapa **Step 6: Configure Security Group**, configurar o security group para abrir a porta 8080
 6. Baixar chave de acesso (ou usar uma existente se já tiver a chave em sua máquina local);
 7. Conectar via SSH na VM e realizar a instação do agente do CodeDeploy:
@@ -83,7 +83,7 @@ sudo service codedeploy-agent status
 5. Atribuir um nome para o grupo (ex: _producao_)
 6. Selecionar o service role criado anteriormente: **CodeDeployServiceRole**
 7. Selecionar o tipo do deploy como **In-place / No local**
-8. Escolher a configuração do ambiente como **Amazon EC2 Instances / Instâncias do Amazon EC2** e escolher a mesma tag atribuída para a VM (ex: chave _codedeploy_ e valor _yes_)
+8. Escolher a configuração do ambiente como **Amazon EC2 Instances / Instâncias do Amazon EC2** e escolher a mesma tag atribuída para a VM (ex: chave _codedeploy_ e valor _producao_)
 9. Escolher a opção **nunca** na etapa **Instalar o agente do AWS CodeDeploy** 
 10. Desabilitar a opção **Enable load balancing / Habilitar balanceamento de carga**
 11. Clicar em **Create deployment group**
