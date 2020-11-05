@@ -61,7 +61,7 @@ sudo service codedeploy-agent status
 ## Passo 2: Preparar a aplicação
 
 1. Obter o código fonte de https://github.com/mvneves/codedeploy-example
-2. Gerar um arquivo aplicacao.zip contendo o conteúdo do repositório e fazer upload em um repositório do S3
+2. Gerar um arquivo aplicacao.zip contendo o conteúdo do repositório e fazer upload em um bucket do S3
 
 ## Passo 3: Configurar o serviço CodeDeploy
 
