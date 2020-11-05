@@ -5,7 +5,7 @@
 
 1. Acessar a console do serviço IAM em https://console.aws.amazon.com/iam
 2. Criar uma nova política de acesso:
-3. Acessar a opção **Polices** no menu e depois criar no botão **Create policy**
+3. Acessar a opção **Polices/Políticas** no menu e depois criar no botão **Create policy / Criar política**
 4. Clicar na aba JSON e colar o seguinte conteúdo:
 
 <pre>
