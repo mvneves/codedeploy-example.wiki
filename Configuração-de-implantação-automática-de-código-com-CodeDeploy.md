@@ -91,13 +91,13 @@ sudo service codedeploy-agent status
 ## Passo 4: Fazer deploy da aplicação
 
 1. Navegar novamente para a aplicação criada no serviço CodeDeploy
-2. Clicar no botão **Create deploy**
-3. Escolher o deployment group criado anteriormente (ex: producao)
+2. Na aba **Deploys / Implantações**, clicar no botão **Create deploy / Criar implantação**
+3. Escolher o **Deployment group / Grupo de implantação** criado anteriormente (ex: _producao_)
 4. Escolher a opção de obter o código fonte do S3
 5. Especificar o caminho do arquivo .zip no S3 (ex: s3://nome-do-bucket/aplicacao.zip)
-6. Na seção **Additional deployment behavior settings**, marcar a opção _Don't fail the deployment ..._ e a _Overwrite the content_
-7. Clicar em **Create deployment**
-8. Verificar se a aplicação subiu com sucesso na instância alvo
+6. Na seção **Additional deployment behavior settings / Configurações adicionais do comportamento de implantação**, marcar a opção _Não causar a falha da implantação..._ e a _Substituir o conteúdo_
+7. Clicar em **Create deployment / Criar implantação**
+8. Acompanhar o progresso da implantação e, quando concluída, verificar se a aplicação subiu com sucesso (Obs: acessar o IP público da VM usando a porta 8080 pelo browser)
 
 ## Referências:
 
