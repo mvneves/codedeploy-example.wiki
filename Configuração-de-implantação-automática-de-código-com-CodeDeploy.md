@@ -77,15 +77,16 @@ sudo service codedeploy-agent status
 ### Configurar uma nova aplicação no CodeDeploy
 
 1. Acessar o serviço **CodeDeploy**
-2. Acessar a opção **Applications / Aplicativos* no menu lateral e clicar em **Create application / Criar aplicativo**
+2. Acessar a opção **Applications / Aplicativos** no menu lateral e clicar em **Create application / Criar aplicativo**
 3. Escolher um nome qualquer para a aplicação, escolher a plataforma **EC2/On-premises / EC2/local** e clicar botão **Create application / Criar aplicativo**
 4. Acessar a aplicação récem criada e clicar em **Create deployment group / Criar grupo de implantação**
 5. Atribuir um nome para o grupo (ex: producao)
 6. Selecionar o service role criado anteriormente: ** CodeDeployServiceRole**
 7. Selecionar o tipo do deploy como **In-place / No local**
-8. Escolher a configuração do ambiente como **Amazon EC2 Instances** e escolher a mesma tag atribuida para a VM
-9. Desabilitar a opção **Enable load balancing**
-10. Clicar em **Create deployment group**
+8. Escolher a configuração do ambiente como **Amazon EC2 Instances / Instâncias do Amazon EC2** e escolher a mesma tag atribuída para a VM (ex: chave codedeploy e valor yes)
+9. Escolher a opção **nunca** na etapa **Instalar o agente do AWS CodeDeploy** 
+10. Desabilitar a opção **Enable load balancing / Habilitar balanceamento de carga**
+11. Clicar em **Create deployment group**
 
 ## Passo 4: Fazer deploy da aplicação
 
