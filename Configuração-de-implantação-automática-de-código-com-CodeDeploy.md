@@ -27,19 +27,19 @@
 5. Depois, clicar em **Review policy / Revisar política**
 6. Especificar o nome **CodeDeployDemo-EC2-Permissions** e clicar em **Create policy / Criar política**  
 7. Acessar a opção **Role / Funções** no menu lateral e depois criar no botão **Create role / Criar função**
-8. Escolher **AWS service** e, da lista **Choose the service that will use this role** escolher **EC2**
-9. Clicar em **Next**
-10. Na página **Attached permissions policy**, escolher o nome da política criada anteriormente
-11. Clicar em **Next** até a etapa final, escolher o nome do role **CodeDeployDemo-EC2-Instance-Profile** e clicar em **Create role**
+8. Escolher **AWS service / Serviço da AWS** e, da lista que aparecerá abaixo escolher **EC2**
+9. Clicar em **Next / Próximo: permissões**
+10. Na página **Attach permissions policy / Attach políticas de permissões**, escolher o nome da política criada anteriormente (com nome CodeDeployDemo-EC2-Permissions)
+11. Clicar em **Next / Próximo** até a etapa final, escolher o nome do role **CodeDeployDemo-EC2-Instance-Profile** e clicar em **Create role / Criar função**
 
 ### Criar uma instância EC2
 
 1. Acessar a console do serviço EC2
-2. Iniciar o wizard através do botão "Launch Instance";
+2. Iniciar o wizard através do botão **Launch Instance / Executar instânica**;
 3. Escolher o sistema operacional Ubuntu Server 18.04 LTS e tipo t2.micro (Free-tier eligible);
-4. Atribuir para a VM o IAM role criado anteriormente (CodeDeployDemo-EC2-Instance-Profile);
+4. Na etapa **Step 3: Configure Instance Details**, atribuir para a VM o **IAM role** criado anteriormente (com nome CodeDeployDemo-EC2-Instance-Profile);
 5. Atribuir uma **tag** para a VM (ex: usar key codeploy e value yes)
-6. Baixar chave de acesso (criar uma nova com o seu nome);
+6. Baixar chave de acesso (ou usar uma existente se já tiver a chave em sua máquina local);
 7. Conectar via SSH na VM e realizar a instação do agente do CodeDeploy:
 
 <pre>
