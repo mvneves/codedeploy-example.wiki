@@ -81,7 +81,7 @@ sudo service codedeploy-agent status
 3. Escolher um nome qualquer para a aplicação, escolher a plataforma **EC2/On-premises / EC2/local** e clicar botão **Create application / Criar aplicativo**
 4. Acessar a aplicação récem criada e clicar em **Create deployment group / Criar grupo de implantação**
 5. Atribuir um nome para o grupo (ex: producao)
-6. Selecionar o service role criado anteriormente: ** CodeDeployServiceRole**
+6. Selecionar o service role criado anteriormente: **CodeDeployServiceRole**
 7. Selecionar o tipo do deploy como **In-place / No local**
 8. Escolher a configuração do ambiente como **Amazon EC2 Instances / Instâncias do Amazon EC2** e escolher a mesma tag atribuída para a VM (ex: chave codedeploy e valor yes)
 9. Escolher a opção **nunca** na etapa **Instalar o agente do AWS CodeDeploy** 
