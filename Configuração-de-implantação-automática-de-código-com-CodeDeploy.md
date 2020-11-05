@@ -26,8 +26,8 @@
 
 5. Depois, clicar em **Review policy / Revisar política**
 6. Especificar o nome **CodeDeployDemo-EC2-Permissions** e clicar em **Create policy / Criar política**  
-7. Acessar a opção **Role / Funções** no menu lateral e depois criar no botão **Create role / Criar função**
-8. Escolher **AWS service / Serviço da AWS** e, da lista que aparecerá abaixo escolher **EC2**
+7. Acessar a opção **Roles / Funções** no menu lateral e depois criar no botão **Create role / Criar função**
+8. Escolher **AWS service / Serviço da AWS** e, da lista que aparecerá abaixo, escolher **EC2**
 9. Clicar em **Next / Próximo: permissões**
 10. Na página **Attach permissions policy / Attach políticas de permissões**, escolher o nome da política criada anteriormente (com nome CodeDeployDemo-EC2-Permissions)
 11. Clicar em **Next / Próximo** até a etapa final, escolher o nome do role **CodeDeployDemo-EC2-Instance-Profile** e clicar em **Create role / Criar função**
@@ -68,21 +68,21 @@ sudo service codedeploy-agent status
 ### Criar um service role para serviço CodeDeploy
 
 1. Acessar a console do IAM: https://console.aws.amazon.com/iam/.
-2. Acessar a opção **Roles** no menu lateral e clicar em **Create role**
-3. Escolher **AWS service** e, da lista **Choose the service that will use this role** escolher **CodeDeploy**
-4. Na opção **Select your use case**, selecionar CodeDeploy
-5. Clicar em **Next** até a última etapa
-6. Por fim, atribuir o nome do role **CodeDeployServiceRole** e clicar em **Create role**
+2. Acessar a opção **Roles / Funções** no menu lateral e clicar em **Create role / Criar função**
+3. Escolher **AWS service / Serviço da AWS** e, da lista que aparecerá abaixo, escolher **CodeDeploy**
+4. Na opção **Select your use case / Selecione seu caso de uso**, selecionar **CodeDeploy**
+5. Clicar em **Next / Próximo** até a última etapa
+6. Por fim, atribuir o nome do role **CodeDeployServiceRole** e clicar em **Create role / Criar função**
 
 ### Configurar uma nova aplicação no CodeDeploy
 
 1. Acessar o serviço **CodeDeploy**
-2. Acessar a opção **Applications* no menu lateral e clicar em **Create application**
-3. Escolher um nome qualquer para a aplicação, escolher a plataforma **EC2/On-premises** e clicar botão **Create application**
-4. Acessar a aplicação récem criada e clicar em **Create deployment group**
+2. Acessar a opção **Applications / Aplicativos* no menu lateral e clicar em **Create application / Criar aplicativo**
+3. Escolher um nome qualquer para a aplicação, escolher a plataforma **EC2/On-premises / EC2/local** e clicar botão **Create application / Criar aplicativo**
+4. Acessar a aplicação récem criada e clicar em **Create deployment group / Criar grupo de implantação**
 5. Atribuir um nome para o grupo (ex: producao)
 6. Selecionar o service role criado anteriormente: ** CodeDeployServiceRole**
-7. Selecionar o tipo do deploy como in-place
+7. Selecionar o tipo do deploy como **In-place / No local**
 8. Escolher a configuração do ambiente como **Amazon EC2 Instances** e escolher a mesma tag atribuida para a VM
 9. Desabilitar a opção **Enable load balancing**
 10. Clicar em **Create deployment group**
