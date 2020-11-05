@@ -5,7 +5,7 @@
 
 1. Acessar a console do serviço IAM em https://console.aws.amazon.com/iam
 2. Criar uma nova política de acesso:
-3. Acessar a opção **Polices/Políticas** no menu e depois criar no botão **Create policy / Criar política**
+3. Acessar a opção **Polices / Políticas** no menu e depois criar no botão **Create policy / Criar política**
 4. Clicar na aba JSON e colar o seguinte conteúdo:
 
 <pre>
@@ -24,9 +24,9 @@
 }
 </pre>
 
-5. Depois, clicar em **Review policy**
-6. Escolher o nome **CodeDeployDemo-EC2-Permissions** e clicar em **Create policy**  
-7. Acessar a opção **Role** no menu lateral e depois criar no botão **Create role**
+5. Depois, clicar em **Review policy / Revisar política**
+6. Especificar o nome **CodeDeployDemo-EC2-Permissions** e clicar em **Create policy / Criar política**  
+7. Acessar a opção **Role / Funções** no menu lateral e depois criar no botão **Create role / Criar função**
 8. Escolher **AWS service** e, da lista **Choose the service that will use this role** escolher **EC2**
 9. Clicar em **Next**
 10. Na página **Attached permissions policy**, escolher o nome da política criada anteriormente
