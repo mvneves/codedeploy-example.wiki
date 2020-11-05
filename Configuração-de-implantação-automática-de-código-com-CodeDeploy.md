@@ -25,12 +25,12 @@
 </pre>
 
 5. Depois, clicar em **Review policy / Revisar política**
-6. Especificar o nome **CodeDeployDemo-EC2-Permissions** e clicar em **Create policy / Criar política**  
+6. Especificar o nome _CodeDeployDemo-EC2-Permissions_ e clicar em **Create policy / Criar política**  
 7. Acessar a opção **Roles / Funções** no menu lateral e depois criar no botão **Create role / Criar função**
 8. Escolher **AWS service / Serviço da AWS** e, da lista que aparecerá abaixo, escolher **EC2**
 9. Clicar em **Next / Próximo: permissões**
 10. Na página **Attach permissions policy / Attach políticas de permissões**, escolher o nome da política criada anteriormente (com nome CodeDeployDemo-EC2-Permissions)
-11. Clicar em **Next / Próximo** até a etapa final, escolher o nome do role **CodeDeployDemo-EC2-Instance-Profile** e clicar em **Create role / Criar função**
+11. Clicar em **Next / Próximo** até a etapa final, escolher o nome do role _CodeDeployDemo-EC2-Instance-Profile_ e clicar em **Create role / Criar função**
 
 ### Criar uma instância EC2
 
@@ -38,7 +38,7 @@
 2. Iniciar o wizard através do botão **Launch Instance / Executar instânica**;
 3. Escolher o sistema operacional Ubuntu Server 18.04 LTS e tipo t2.micro (Free-tier eligible);
 4. Na etapa **Step 3: Configure Instance Details**, atribuir para a VM o **IAM role** criado anteriormente (com nome CodeDeployDemo-EC2-Instance-Profile);
-5. Na etapa **Step 5: Add Tags**, atribuir uma **tag** para a VM (ex: usar key codeploy e value yes)
+5. Na etapa **Step 5: Add Tags**, atribuir uma **tag** para a VM (ex: usar chave _codeploy_ e valor _yes_)
 6. Na etapa **Step 6: Configure Security Group**, configurar o security group para abrir a porta 8080
 6. Baixar chave de acesso (ou usar uma existente se já tiver a chave em sua máquina local);
 7. Conectar via SSH na VM e realizar a instação do agente do CodeDeploy:
@@ -72,7 +72,7 @@ sudo service codedeploy-agent status
 3. Escolher **AWS service / Serviço da AWS** e, da lista que aparecerá abaixo, escolher **CodeDeploy**
 4. Na opção **Select your use case / Selecione seu caso de uso**, selecionar **CodeDeploy**
 5. Clicar em **Next / Próximo** até a última etapa
-6. Por fim, atribuir o nome do role **CodeDeployServiceRole** e clicar em **Create role / Criar função**
+6. Por fim, atribuir o nome do role _CodeDeployServiceRole_ e clicar em **Create role / Criar função**
 
 ### Configurar uma nova aplicação no CodeDeploy
 
@@ -80,10 +80,10 @@ sudo service codedeploy-agent status
 2. Acessar a opção **Applications / Aplicativos** no menu lateral e clicar em **Create application / Criar aplicativo**
 3. Escolher um nome qualquer para a aplicação, escolher a plataforma **EC2/On-premises / EC2/local** e clicar botão **Create application / Criar aplicativo**
 4. Acessar a aplicação récem criada e clicar em **Create deployment group / Criar grupo de implantação**
-5. Atribuir um nome para o grupo (ex: producao)
+5. Atribuir um nome para o grupo (ex: _producao_)
 6. Selecionar o service role criado anteriormente: **CodeDeployServiceRole**
 7. Selecionar o tipo do deploy como **In-place / No local**
-8. Escolher a configuração do ambiente como **Amazon EC2 Instances / Instâncias do Amazon EC2** e escolher a mesma tag atribuída para a VM (ex: chave codedeploy e valor yes)
+8. Escolher a configuração do ambiente como **Amazon EC2 Instances / Instâncias do Amazon EC2** e escolher a mesma tag atribuída para a VM (ex: chave _codedeploy_ e valor _yes_)
 9. Escolher a opção **nunca** na etapa **Instalar o agente do AWS CodeDeploy** 
 10. Desabilitar a opção **Enable load balancing / Habilitar balanceamento de carga**
 11. Clicar em **Create deployment group**
