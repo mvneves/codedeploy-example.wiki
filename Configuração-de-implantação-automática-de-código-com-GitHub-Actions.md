@@ -6,8 +6,8 @@ Esse roteiro considera que já existe um ambiente de implantação previamente c
 ## Passo 2: Prepara o repositório do GitHub
 
 1. Criar um fork do repositório https://github.com/mvneves/codedeploy-example usando sua conta no GitHub
-2. Criar um diretório .github/workflows/ na raiz do repostório recém clonado
-3. Criar um arquivo .yml dentro do diretório .github/workflows/ (exemplo: .github/workflows/deploy-aws.yml) contendo o seguinte conteúdo:
+2. Criar um diretório _.github/workflows/_ na raiz do repostório recém clonado
+3. Criar um arquivo .yml dentro do diretório .github/workflows/ (exemplo: _.github/workflows/deploy-aws.yml_) contendo o seguinte conteúdo:
 
 <pre>
 name: deploy-aws
@@ -62,3 +62,4 @@ jobs:
 3. Acessar a aba Actions do repositório e verificar o estado do job
 5. Caso o job tenha sido concluído com sucesso no passo anterior, verifique se a aplicação subiu com sucesso (acessar o IP público da máquina virtual pelo browser usando a porta 8080
 
+Pronto! Se tudo funcionou corretamente, a partir de agora a aplicação será implantada automaticamente após cada push recebido no repositório.
