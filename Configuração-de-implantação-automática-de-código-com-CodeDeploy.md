@@ -45,7 +45,7 @@
 
 <pre>
 sudo apt-get update
-sudo apt-get install ruby wget
+sudo apt-get install -y ruby wget
 cd /home/ubuntu
 wget https://aws-codedeploy-us-east-1.s3.us-east-1.amazonaws.com/latest/install
 chmod +x ./install
