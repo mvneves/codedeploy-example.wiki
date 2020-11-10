@@ -6,7 +6,7 @@ Esse roteiro considera que já existe um ambiente de implantação previamente c
 ## Passo 2: Prepara o repositório do GitHub
 
 1. Criar um fork do repositório https://github.com/mvneves/codedeploy-example usando sua conta no GitHub
-2. Criar um diretório _.github/workflows/_ na raiz do repostório recém clonado
+2. Criar um diretório _.github/workflows/_ na raiz do novo repostório
 3. Criar um arquivo .yml dentro do diretório .github/workflows/ (exemplo: _.github/workflows/deploy-aws.yml_) contendo o seguinte conteúdo:
 
 <pre>
