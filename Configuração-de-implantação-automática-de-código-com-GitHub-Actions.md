@@ -46,7 +46,7 @@ jobs:
 
 4. Trocar APPLICATION_NAME pelo nome da aplicação usado no serviço AWS CodeDeploy; trocar DEPLOYMENT_GROUP pelo nome do grupo de implantação usando no serviço AWS CodeDeploy.
 
-## Passo 3. Configurar as variáveis (secrets) de ambiente no GitHub
+## Passo 3: Configurar as variáveis (secrets) de ambiente no GitHub
 
 1. Acessar a aba **Settings** e depois a opção **Secrets** no menu lateral
 2. Cadastrar as seguintes variáveis:
@@ -55,7 +55,7 @@ jobs:
 - SESSION_TOKEN: valor da variável aws_session_token obtido na página do AWS Educate
 - S3_BUCKET: nome do bucket no S3 usado para fazer o upload da aplicação
 
-## Passo 4. Testar a implantação automática
+## Passo 4: Testar a implantação automática
 
 1. Editar o arquivo hello.py e alterar a mensagem 'Hello, world"' para outra frase qualquer
 2. Commit e dar push na modificação
