@@ -39,28 +39,22 @@ sudo service codedeploy-agent status
 
 ## Passo 3: Configurar o serviço CodeDeploy
 
-### Criar um service role para serviço CodeDeploy
-
-1. Acessar a console do IAM: https://console.aws.amazon.com/iam/.
-2. Acessar a opção **Roles / Funções** no menu lateral e clicar em **Create role / Criar função**
-3. Escolher **AWS service / Serviço da AWS** e, da lista que aparecerá abaixo, escolher **CodeDeploy**
-4. Na opção **Select your use case / Selecione seu caso de uso**, selecionar **CodeDeploy**
-5. Clicar em **Next / Próximo** até a última etapa
-6. Por fim, atribuir o nome do role _CodeDeployServiceRole_ e clicar em **Create role / Criar função**
-
 ### Configurar uma nova aplicação no CodeDeploy
 
 1. Acessar o serviço **CodeDeploy**
 2. Acessar a opção **Applications / Aplicativos** no menu lateral e clicar em **Create application / Criar aplicativo**
 3. Escolher um nome qualquer para a aplicação, escolher a plataforma **EC2/On-premises / EC2/local** e clicar botão **Create application / Criar aplicativo**
-4. Acessar a aplicação récem criada e clicar em **Create deployment group / Criar grupo de implantação**
-5. Atribuir um nome para o grupo (ex: _producao_)
-6. Selecionar o service role criado anteriormente: **CodeDeployServiceRole**
-7. Selecionar o tipo do deploy como **In-place / No local**
-8. Escolher a configuração do ambiente como **Amazon EC2 Instances / Instâncias do Amazon EC2** e escolher a mesma tag atribuída para a VM (ex: chave _codedeploy_ e valor _producao_)
-9. Escolher a opção **nunca** na etapa **Instalar o agente do AWS CodeDeploy** 
-10. Desabilitar a opção **Enable load balancing / Habilitar balanceamento de carga**
-11. Clicar em **Create deployment group**
+
+### Configurar um grupo de deploy
+
+1. Acessar a aplicação récem criada e clicar em **Create deployment group / Criar grupo de implantação**
+2. Atribuir um nome para o grupo (ex: _producao_)
+3. Selecionar o service role disponibilizado pelo AWS Educate: **LabRole**
+4. Selecionar o tipo do deploy como **In-place / No local**
+5. Escolher a configuração do ambiente como **Amazon EC2 Instances / Instâncias do Amazon EC2** e escolher a mesma tag atribuída para a VM (ex: chave _codedeploy_ e valor _producao_)
+6. Escolher a opção **nunca** na etapa **Instalar o agente do AWS CodeDeploy** 
+7. Desabilitar a opção **Enable load balancing / Habilitar balanceamento de carga**
+8. Clicar em **Create deployment group**
 
 ## Passo 4: Fazer deploy da aplicação
 
@@ -69,7 +63,8 @@ sudo service codedeploy-agent status
 3. Escolher o **Deployment group / Grupo de implantação** criado anteriormente (ex: _producao_)
 4. Escolher a opção de obter o código fonte do S3
 5. Especificar o caminho do arquivo .zip no S3 (ex: s3://nome-do-bucket/aplicacao.zip)
-6. Na seção **Additional deployment behavior settings / Configurações adicionais do comportamento de implantação**, marcar a opção _Não causar a falha da implantação..._ e a _Substituir o conteúdo_
+6. Na seção **Deployment behavior settings / Configurações adicionais do comportamento de implantação**, marcar a opção _Don't fail the deployment... / Não causar a falha da implantação..._ e a _Overwrite the content
+ / Substituir o conteúdo_
 7. Clicar em **Create deployment / Criar implantação**
 8. Acompanhar o progresso da implantação e, quando concluída, verificar se a aplicação subiu com sucesso (Obs: acessar o IP público da VM usando a porta 8080 pelo browser)
 
