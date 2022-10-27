@@ -10,7 +10,7 @@ Essa página é destinada aos alunos que estão usando AWS Academy. Se você est
 4. Escolher o sistema operacional Ubuntu Server 22.04 LTS e tipo t2.micro (Free-tier eligible);
 5. Baixar chave de acesso (ou usar uma existente se já tiver a chave em sua máquina local);
 6. Na seção **Network settings**, configurar um security group para abrir a porta 8080
-7. Na seção **Advance configuration**, atribuir para a VM o **IAM role** disponibilizado pelo AWS Academy (com nome LabRole);
+7. Na seção **Advance configuration**, atribuir para a VM o **IAM role** disponibilizado pelo AWS Academy (com nome LabInstanceProfile);
 8. Conectar via SSH na VM e realizar a instação do agente do CodeDeploy:
 
 <pre>
