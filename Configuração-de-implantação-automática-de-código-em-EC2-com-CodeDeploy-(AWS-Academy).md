@@ -4,13 +4,13 @@
 ### Criar uma instância EC2
 
 1. Acessar a console do serviço EC2
-2. Iniciar o wizard através do botão **Launch Instance / Executar instânica**;
-3. Escolher o sistema operacional Ubuntu Server 22.04 LTS e tipo t2.micro (Free-tier eligible);
-4. Na etapa **Step 3: Configure Instance Details**, atribuir para a VM o **IAM role** disponibilizado pelo AWS Academy (com nome LabRole);
-5. Na etapa **Step 5: Add Tags**, atribuir uma **tag** para a VM (ex: usar chave _codedeploy_ e valor _producao_)
-6. Na etapa **Step 6: Configure Security Group**, configurar o security group para abrir a porta 8080
-6. Baixar chave de acesso (ou usar uma existente se já tiver a chave em sua máquina local);
-7. Conectar via SSH na VM e realizar a instação do agente do CodeDeploy:
+2. Iniciar a criação de VM através do botão **Launch Instance / Executar instânica**;
+3. Especificar um nome para a VM e adicionar a **tag** que será usada pelo CodeDeploy para selecionar a VM onde o código será implantado (ex: usar chave _codedeploy_ e valor _producao_)
+4. Escolher o sistema operacional Ubuntu Server 22.04 LTS e tipo t2.micro (Free-tier eligible);
+5. Baixar chave de acesso (ou usar uma existente se já tiver a chave em sua máquina local);
+6. Na seção **Network settings**, configurar um security group para abrir a porta 8080
+7. Na seção **Advance configuration**, atribuir para a VM o **IAM role** disponibilizado pelo AWS Academy (com nome LabRole);
+8. Conectar via SSH na VM e realizar a instação do agente do CodeDeploy:
 
 <pre>
 sudo apt-get update
