@@ -1,43 +1,12 @@
 
 ## Passo 1: Preparar uma instância do EC2 para receber o deploy
 
-### Criar um IAM profile para permitir que a VM possa acessar o S3
-
-1. Acessar a console do serviço IAM em https://console.aws.amazon.com/iam
-2. Criar uma nova política de acesso:
-3. Acessar a opção **Polices / Políticas** no menu e depois criar no botão **Create policy / Criar política**
-4. Clicar na aba JSON e colar o seguinte conteúdo:
-
-<pre>
-{
-    "Version": "2012-10-17",
-    "Statement": [
-        {
-            "Action": [
-                "s3:Get*",
-                "s3:List*"
-            ],
-            "Effect": "Allow",
-            "Resource": "*"
-        }
-    ]
-}
-</pre>
-
-5. Depois, clicar em **Review policy / Revisar política**
-6. Especificar o nome _CodeDeployDemo-EC2-Permissions_ e clicar em **Create policy / Criar política**  
-7. Acessar a opção **Roles / Funções** no menu lateral e depois criar no botão **Create role / Criar função**
-8. Escolher **AWS service / Serviço da AWS** e, da lista que aparecerá abaixo, escolher **EC2**
-9. Clicar em **Next / Próximo: permissões**
-10. Na página **Attach permissions policy / Attach políticas de permissões**, escolher o nome da política criada anteriormente (com nome CodeDeployDemo-EC2-Permissions)
-11. Clicar em **Next / Próximo** até a etapa final, escolher o nome do role _CodeDeployDemo-EC2-Instance-Profile_ e clicar em **Create role / Criar função**
-
 ### Criar uma instância EC2
 
 1. Acessar a console do serviço EC2
 2. Iniciar o wizard através do botão **Launch Instance / Executar instânica**;
-3. Escolher o sistema operacional Ubuntu Server 18.04 LTS e tipo t2.micro (Free-tier eligible);
-4. Na etapa **Step 3: Configure Instance Details**, atribuir para a VM o **IAM role** criado anteriormente (com nome CodeDeployDemo-EC2-Instance-Profile);
+3. Escolher o sistema operacional Ubuntu Server 22.04 LTS e tipo t2.micro (Free-tier eligible);
+4. Na etapa **Step 3: Configure Instance Details**, atribuir para a VM o **IAM role** disponibilizado pelo AWS Academy (com nome LabRole);
 5. Na etapa **Step 5: Add Tags**, atribuir uma **tag** para a VM (ex: usar chave _codedeploy_ e valor _producao_)
 6. Na etapa **Step 6: Configure Security Group**, configurar o security group para abrir a porta 8080
 6. Baixar chave de acesso (ou usar uma existente se já tiver a chave em sua máquina local);
