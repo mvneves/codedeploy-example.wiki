@@ -1,3 +1,4 @@
+Essa página é destinada aos alunos que estão usando uma conta AWS privada. Se você está usando uma conta AWS Academy, seguir o [roteiro](https://github.com/mvneves/codedeploy-example/wiki/Configura%C3%A7%C3%A3o-de-implanta%C3%A7%C3%A3o-autom%C3%A1tica-de-c%C3%B3digo-em-EC2-com-CodeDeploy-(AWS-Academy)) correspondente.
 
 ## Passo 1: Preparar uma instância do EC2 para receber o deploy
 
