@@ -1,7 +1,7 @@
 
 ## Passo 1: Preparar um ambiente de implantação no serviço AWS CodeDeploy
 
-Esse roteiro considera que já existe um ambiente de implantação previamente configurado no serviço AWS CodeDeploy. Caso ainda não tenha feito, seguir os passos do [roteiro sobre CodeDeploy](https://github.com/mvneves/codedeploy-example/wiki/Configura%C3%A7%C3%A3o-de-implanta%C3%A7%C3%A3o-autom%C3%A1tica-de-c%C3%B3digo-com-CodeDeploy).
+Esse roteiro considera que já existe um ambiente de implantação previamente configurado no serviço AWS CodeDeploy. Caso ainda não tenha feito, seguir os passos do [roteiro sobre CodeDeploy](https://github.com/mvneves/codedeploy-example/wiki/Configura%C3%A7%C3%A3o-de-implanta%C3%A7%C3%A3o-autom%C3%A1tica-de-c%C3%B3digo-em-EC2-com-CodeDeploy-(AWS-Academy)).
 
 ## Passo 2: Prepara o repositório do GitHub
 
