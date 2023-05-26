@@ -59,7 +59,7 @@ sudo service codedeploy-agent status
 ## Passo 4: Fazer deploy da aplicação
 
 1. Navegar novamente para a aplicação criada no serviço CodeDeploy
-2. Na aba **Deploys / Implantações**, clicar no botão **Create deploy / Criar implantação**
+2. Na aba **Deployments / Implantações**, clicar no botão **Create deployment / Criar implantação**
 3. Escolher o **Deployment group / Grupo de implantação** criado anteriormente (ex: _producao_)
 4. Escolher a opção de obter o código fonte do S3
 5. Especificar o caminho do arquivo .zip no S3 (ex: s3://nome-do-bucket/aplicacao.zip)
